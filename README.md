@@ -14,6 +14,10 @@ Four black pins wins. A won/lost score is kept for the app session.
 
 Desktop keyboard shortcuts are not ported (touch UI). TalkBack descriptions, 48dp touch targets and no colour-only meaning were added.
 
+## Sound and layout
+- Sound effects (peg place/remove, submit, one tick per pin, win, lose, new game) are synthesised in code (`audio/`), so there are no audio asset files. The **Sound** chip mutes them; the choice is remembered.
+- The board scales to the screen: portrait shrinks the rows to fit (scrolling only on very small screens), landscape shows the board beside the controls, wide screens cap the content width.
+
 ## Project layout
 ```
 app/src/main/java/com/aschalew/codebreaker
@@ -21,7 +25,7 @@ app/src/main/java/com/aschalew/codebreaker
 ├── domain/    pure Kotlin, no Android imports: PegColour, Code, Feedback, FeedbackEvaluator,
 │              Game, GuessDraft, GameSession (immutable; every operation returns a new value)
 └── ui/        GameViewModel (StateFlow), GameScreen, Pegs, theme/
-app/src/test   JUnit4 tests for the whole domain layer (24 tests)
+app/src/test   JUnit4 tests for the whole domain layer (34 tests)
 docs/          porting notes and ADR
 ```
 

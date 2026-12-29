@@ -27,4 +27,7 @@
     <string name="colour_orange">Orange</string>
     <string name="colour_blue">Blue</string>
     <string name="how_to_play">Crack the 4-peg code in 10 guesses. Black pin: right colour and place. White pin: right colour, wrong place.</string>
+    <string name="sound_on">Sound on</string>
+    <string name="sound_off">Sound off</string>
+    <string name="sound">Sound</string>
 </resources>
