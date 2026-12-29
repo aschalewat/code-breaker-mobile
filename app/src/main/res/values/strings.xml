@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Code Breaker</string>
+    <string name="score">Won %1$d · Lost %2$d</string>
+    <string name="secret_code">CODE</string>
+    <string name="hidden_peg">Hidden peg</string>
+    <string name="empty_slot">Empty slot %1$d</string>
+    <string name="slot_filled">Slot %1$d: %2$s. Tap to remove</string>
+    <string name="attempts_left">%1$d guesses left</string>
+    <string name="status_won">You cracked the code!</string>
+    <string name="status_lost">Out of guesses. The code is revealed above.</string>
+    <string name="submit">Submit</string>
+    <string name="undo">Undo</string>
+    <string name="clear">Clear</string>
+    <string name="new_game">New game</string>
+    <string name="symbols">Symbols</string>
+    <string name="symbols_on">Symbols on</string>
+    <string name="symbols_off">Symbols off</string>
+    <string name="pick_colour">Add %1$s peg</string>
+    <string name="row_description">Guess %1$d: %2$s. %3$d in the right place, %4$d right colour in the wrong place</string>
+    <string name="row_future">Guess %1$d: not played yet</string>
+    <string name="row_current">Guess %1$d: current guess</string>
+    <string name="colour_green">Green</string>
+    <string name="colour_yellow">Yellow</string>
+    <string name="colour_red">Red</string>
+    <string name="colour_gray">Gray</string>
+    <string name="colour_orange">Orange</string>
+    <string name="colour_blue">Blue</string>
+    <string name="how_to_play">Crack the 4-peg code in 10 guesses. Black pin: right colour and place. White pin: right colour, wrong place.</string>
+</resources>
